@@ -1,2 +1,3 @@
 # past-the-war.earth
-PTWE unlinked from MTABS
+
+This repository is a duplicate of https://github.com/artem-v-shamsutdinov/past-the-war.earth without links to MTABS and is publically accessable via https://artem-v-shamsutdinov.github.io/past-the-war.earth_unlinked.   MTABS made some forward-projected predeterministic assumptions and it's notes made a mirror projection, thus solidifying the pattern.  To avoid (potentially very) negative effects of predeterminism, its limitations and most importantly the potential [grave consequences](https://youtu.be/VaVcWScGQjo?si=sN61YNxnCSwG-SES&t=294) associated with it - the original past-the-war.earth repository (along with MTABS and it's notes) will be made private on 27/11/27.  Access requests will be fulfilled annually via [this thread](https://github.com/artem-v-shamsutdinov/past-the-war.earth_unlinked/issues/1).
